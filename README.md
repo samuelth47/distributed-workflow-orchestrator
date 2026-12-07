@@ -66,13 +66,6 @@ client -> FastAPI -> PostgreSQL (job state)
                                       |
                                 Prometheus -> Grafana
 ```
-
-## Strong resume bullets
-
-- Built a distributed workflow orchestrator with FastAPI, PostgreSQL, Redis, and Docker Compose, supporting asynchronous job execution, durable status history, cancellation, and retries with exponential backoff.
-- Instrumented the platform with Prometheus metrics, health checks, structured logging, and a Grafana dashboard for job throughput, failures, attempts, and latency.
-- Added automated tests for retry policy, task execution, and request validation, with a local reproducible development environment.
-
 ## Next upgrades
 
 1. Add authentication and per-user job ownership.
